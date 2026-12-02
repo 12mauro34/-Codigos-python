@@ -31,10 +31,4 @@ python 05_demanda_bicicletas.py
 
 Cada script imprime sus métricas y muestra al menos una gráfica.
 
-## Fuentes de los datos
 
-- Seguros: [stedy/Machine-Learning-with-R-datasets](https://github.com/stedy/Machine-Learning-with-R-datasets)
-- Tarjetas de crédito: [UCI Credit Approval](https://archive.ics.uci.edu/dataset/27/credit+approval)
-- Vino: [UCI Wine Quality](https://archive.ics.uci.edu/dataset/186/wine+quality)
-- Cultivos: [Gladiator07/Harvestify](https://github.com/Gladiator07/Harvestify)
-- Bicicletas: [UCI Seoul Bike Sharing Demand](https://archive.ics.uci.edu/dataset/560/seoul+bike+sharing+demand)
